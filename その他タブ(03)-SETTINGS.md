@@ -19,7 +19,7 @@
 
 ## 
 
-## 壁紙 {#壁紙}
+## 壁紙
 
 ・「Wallpaper」で画像ファイルを指定すると、プラグインの背景を変えることができます。
 
@@ -27,33 +27,33 @@
 
 ・例として、Adobe Fireflyで作成した以下の画像を使用します。
 
-![][image63]
+![alt](https://github.com/cyross/2686V-Operation-Manual/blob/main/Assets/img/wp/wp_sample0.png)
 
 ### 
 
 ### Stretch
 
-![][image64]
+![](https://github.com/cyross/2686V-Operation-Manual/blob/main/Assets/img/wp/wp_sample1.png)
 
 ・画像を画面に収まるように縦横ともに拡大・縮小させて表示します。
 
 ### Fill
 
-![][image65]
+![](https://github.com/cyross/2686V-Operation-Manual/blob/main/Assets/img/wp/wp_sample2.png)
 
 ・画像の縦横比を守りながら、拡大・縮小表示させます。  
 　画像の比率によっては背景が被ることがあります。
 
 ### Fit
 
-![][image66]
+![](https://github.com/cyross/2686V-Operation-Manual/blob/main/Assets/img/wp/wp_sample3.png)
 
 ・「Fit」：「Fill」と同様ですが、逆に背景が見切れることがあります。  
 ・見切れた場所は、背景のブラー映像が後ろに表示されます。
 
 ### Original
 
-![][image67]
+![](https://github.com/cyross/2686V-Operation-Manual/blob/main/Assets/img/wp/wp_sample4.png)
 
 ・元の画像の解像度のまま、中心に貼り付けます。
 
