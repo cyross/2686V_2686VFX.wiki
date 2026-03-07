@@ -1,4 +1,8 @@
+![alt](images/tabs/2686V_SETTINGS.png)
+
 ・その他設定を管理します。
+
+![alt](images/tabs/2686V_SETTINGS.png)
 
 ・「Load Setting」でファイルに保存した設定を読み込んで反映させます
 
@@ -19,8 +23,6 @@
 ・仮想MIDIキーボードの表示状態
 ```
 
-## 
-
 ## 壁紙
 
 ・「Wallpaper」で画像ファイルを指定すると、プラグインの背景を変えることができます。
@@ -29,33 +31,33 @@
 
 ・例として、Adobe Fireflyで作成した以下の画像を使用します。
 
-![alt](https://github.com/cyross/2686V-Operation-Manual/blob/main/Assets/img/wp/wp_sample0.png)
+![alt](images/wp/wp_sample0.png)
 
 ### 
 
 ### Stretch
 
-![](https://github.com/cyross/2686V-Operation-Manual/blob/main/Assets/img/wp/wp_sample1.png)
+![](images/wp/wp_sample1.png)
 
 ・画像を画面に収まるように縦横ともに拡大・縮小させて表示します。
 
 ### Fill
 
-![](https://github.com/cyross/2686V-Operation-Manual/blob/main/Assets/img/wp/wp_sample2.png)
+![](images/wp/wp_sample2.png)
 
 ・画像の縦横比を守りながら、拡大・縮小表示させます。  
 　画像の比率によっては背景が被ることがあります。
 
 ### Fit
 
-![](https://github.com/cyross/2686V-Operation-Manual/blob/main/Assets/img/wp/wp_sample3.png)
+![](images/wp/wp_sample3.png)
 
 ・「Fit」：「Fill」と同様ですが、逆に背景が見切れることがあります。  
 ・見切れた場所は、背景のブラー映像が後ろに表示されます。
 
 ### Original
 
-![](https://github.com/cyross/2686V-Operation-Manual/blob/main/Assets/img/wp/wp_sample4.png)
+![](images/wp/wp_sample4.png)
 
 ・元の画像の解像度のまま、中心に貼り付けます。
 
