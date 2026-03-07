@@ -485,7 +485,7 @@ SLに達成してからの減衰率を設定します。
 | 12 | Mini Alt Sine | ![](images/opzx3_ws/opzx3_ws_12.png) |  |
 | 13 | Mini Alt Abs Sine | ![](images/opzx3_ws/opzx3_ws_13.png) |  |
 | 14 | Half Square | ![](images/opzx3_ws/opzx3_ws_14.png) |  |
-| 15 | \--- |  | OPXでは波形メモリのため省略 |
+| 15 | \--- |  | MA-3では波形メモリのため省略 |
 | 16 | Triangle | ![](images/opzx3_ws/opzx3_ws_16.png) |  |
 | 17 | Half Triangle | ![](images/opzx3_ws/opzx3_ws_17.png) |  |
 | 18 | Abs Triangle | ![](images/opzx3_ws/opzx3_ws_18.png) |  |
@@ -493,7 +493,7 @@ SLに達成してからの減衰率を設定します。
 | 20 | Alt Triangle | ![](images/opzx3_ws/opzx3_ws_20.png) |  |
 | 21 | Alt Abs Triangle | ![](images/opzx3_ws/opzx3_ws_21.png) |  |
 | 22 | Quad Half Square | ![](images/opzx3_ws/opzx3_ws_22.png) |  |
-| 23 | \--- |  | OPXでは波形メモリのため省略 |
+| 23 | \--- |  | MA-3では波形メモリのため省略 |
 | 24 | Diagram | ![](images/opzx3_ws/opzx3_ws_24.png) |  |
 | 25 | Half Diagram | ![](images/opzx3_ws/opzx3_ws_25.png) |  |
 | 26 | Abs Half Saw Up | ![](images/opzx3_ws/opzx3_ws_26.png) |  |
