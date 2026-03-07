@@ -309,10 +309,10 @@ ONにすると、キーが高くなるほど音に変化をつけます。
 
 | 2686V値 | 形状 | 波形図 |
 | :---: | :---: | :---: |
-| 0 | Sine | ![][image74] |
-| 1 | Half | ![][image75] |
-| 2 | Abs | ![][image76] |
-| 3 | Pulse  | ![][image77] |
+| 0 | Sine | ![](images/opl_eg/opl_eg_0.png) |
+| 1 | Half | ![](images/opl_eg/opl_eg_1.png) |
+| 2 | Abs | ![](images/opl_eg/opl_eg_2.png) |
+| 3 | Pulse  | ![](images/opl_eg/opl_eg_3.png) |
 
 ## LFOカテゴリ
 
