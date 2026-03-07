@@ -227,11 +227,11 @@ LFOの速度を設定できます。
 
 # オペレーターグループ
 
+![alt](images/tabs/2686V_OPNA_params.png)
+
 ・ここでは、オペレーター単位で係数を指定できます。
 
 ## PARMETERSカテゴリ
-
-![alt](images/tabs/2686V_OPNA_params.png)
 
 ### MUL
 
