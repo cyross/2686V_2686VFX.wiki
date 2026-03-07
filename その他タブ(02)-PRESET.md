@@ -1,6 +1,10 @@
+![alt](images/tabs/2686V_PRESET.png)
+
 ・このタブでは、プリセットの管理全般を執り行えます。
 
 # プリセットリストテーブル
+
+![alt](images/tabs/2686V_PRESET_table.png)
 
 ・読み込み・書き込みたいプリセットを選択できます。  
 ・リスト中のプリセットをクリックして、後述の「Load Preset」ボタンをクリックすると  
@@ -8,6 +12,8 @@
 ・リスト中のプリセットをダブルクリックしても同様の操作が可能です。
 
 # 検索ボックス(Search)
+
+![alt](images/tabs/2686V_PRESET_path_and_search.png)
 
 ・プリセットの検索ができます。  
 ・「Search」テキストボックスに文字列を記入すると、リストが更新されます。  
@@ -19,12 +25,16 @@
 
 # メタデータボックス(Preset Info)
 
+![alt](images/tabs/2686V_PRESET_meta.png)
+
 ・プリセットリストテーブルにあるプリセットを選択した時、このエリアにその情報が記載されます。
 
 ・プリセットを保存する際、この情報をもとに記録されます。  
 ・プリセットファイル名は、**「Name」欄に記載されているもの+ .xml** となります。
 
 # 操作ボタン
+
+![alt](images/tabs/2686V_PRESET_buttons.png)
 
 ## Init Preset ボタン
 
