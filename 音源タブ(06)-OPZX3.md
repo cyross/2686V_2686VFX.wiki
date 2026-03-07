@@ -485,7 +485,7 @@ SLに達成してからの減衰率を設定します。
 | 12 | Mini Alt Sine | ![](images/opzx3_ws/opzx3_ws_12.png) |  |
 | 13 | Mini Alt Abs Sine | ![](images/opzx3_ws/opzx3_ws_13.png) |  |
 | 14 | Half Square | ![](images/opzx3_ws/opzx3_ws_14.png) |  |
-| 15 | \--- |  |  |
+| 15 | \--- |  | OPXでは波形メモリのため省略 |
 | 16 | Triangle | ![](images/opzx3_ws/opzx3_ws_16.png) |  |
 | 17 | Half Triangle | ![](images/opzx3_ws/opzx3_ws_17.png) |  |
 | 18 | Abs Triangle | ![](images/opzx3_ws/opzx3_ws_18.png) |  |
@@ -493,7 +493,7 @@ SLに達成してからの減衰率を設定します。
 | 20 | Alt Triangle | ![](images/opzx3_ws/opzx3_ws_20.png) |  |
 | 21 | Alt Abs Triangle | ![](images/opzx3_ws/opzx3_ws_21.png) |  |
 | 22 | Quad Half Square | ![](images/opzx3_ws/opzx3_ws_22.png) |  |
-| 23 | \--- |  |  |
+| 23 | \--- |  | OPXでは波形メモリのため省略 |
 | 24 | Diagram | ![](images/opzx3_ws/opzx3_ws_24.png) |  |
 | 25 | Half Diagram | ![](images/opzx3_ws/opzx3_ws_25.png) |  |
 | 26 | Abs Half Saw Up | ![](images/opzx3_ws/opzx3_ws_26.png) |  |
@@ -531,8 +531,8 @@ SLに達成してからの減衰率を設定します。
 | 58 | [EX026]Wavefolded Sine (Hard) | ![](images/opzx3_ws/opzx3_ws_58.png) |  |
 | 59 | [EX027]Bitwise XOR Fractal | ![](images/opzx3_ws/opzx3_ws_59.png) |  |
 | 60 | [EX028]Bitwise AND Texture | ![](images/opzx3_ws/opzx3_ws_60.png) |  |
-| 61 | [EX029]Self-Modulated Sine(FB=1) | ![](images/opzx3_ws/opzx3_ws_6.png) |  |
-| 62 | [EX030]Self-Modulated Sine(FB=2) | ![](images/opzx3_ws/opzx3_ws_6.png) |  |
+| 61 | [EX029]Self-Modulated Sine(FB=1) | ![](images/opzx3_ws/opzx3_ws_61.png) |  |
+| 62 | [EX030]Self-Modulated Sine(FB=2) | ![](images/opzx3_ws/opzx3_ws_62.png) |  |
 
 ・「PCM」ボタンをクリックすると、波形として使用する音声ファイルを選択できます。  
 ・「WS」で鳴らす周期はキーを押したときの周波数、「FIX」のチェックを入れたときは「FFREQ」値に影響します。。  
