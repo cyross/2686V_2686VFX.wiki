@@ -470,38 +470,69 @@ SLに達成してからの減衰率を設定します。
 
 | 2686V値 | 変化量 | 波形図 | 備考 |
 | :---: | :---: | :---: | :---: |
-| 0 | Sine | ![][image86] |  |
-| 1 | Half Sine | ![][image87] |  |
-| 2 | Abs Sine | ![][image88] |  |
-| 3 | Quadra Abs Half Sin | ![][image89] |  |
-| 4 | Alt Sine | ![][image90] |  |
-| 5 | Alt Abs Sine | ![][image91] |  |
-| 6 | Square | ![][image92] |  |
-| 7 | Log Saw | ![][image93] |  |
-| 8 | Pudding Sine | ![][image94] |  |
-| 9 | Half Pudding Sine | ![][image95] |  |
-| 10 | Abs Pudding Sine | ![][image96] |  |
-| 11 | Quad Abs Pudding Sine | ![][image97] |  |
-| 12 | Mini Alt Sine | ![][image98] |  |
-| 13 | Mini Alt Abs Sine | ![][image99] |  |
-| 14 | Half Square | ![][image100] |  |
+| 00 | Sine | ![](images/opzx3_ws/opzx3_ws_00.png) |  |
+| 01 | Half Sine | ![](images/opzx3_ws/opzx3_ws_01.png) |  |
+| 02 | Abs Sine | ![](images/opzx3_ws/opzx3_ws_02.png) |  |
+| 03 | Quadra Abs Half Sin | ![](images/opzx3_ws/opzx3_ws_03.png) |  |
+| 04 | Alt Sine | ![](images/opzx3_ws/opzx3_ws_04.png) |  |
+| 05 | Alt Abs Sine | ![](images/opzx3_ws/opzx3_ws_05.png) |  |
+| 06 | Square | ![](images/opzx3_ws/opzx3_ws_06.png) |  |
+| 07 | Log Saw | ![](images/opzx3_ws/opzx3_ws_07.png) |  |
+| 08 | Pudding Sine | ![](images/opzx3_ws/opzx3_ws_08.png) |  |
+| 09 | Half Pudding Sine | ![](images/opzx3_ws/opzx3_ws_09.png) |  |
+| 10 | Abs Pudding Sine | ![](images/opzx3_ws/opzx3_ws_10.png) |  |
+| 11 | Quad Abs Pudding Sine | ![](images/opzx3_ws/opzx3_ws_11.png) |  |
+| 12 | Mini Alt Sine | ![](images/opzx3_ws/opzx3_ws_12.png) |  |
+| 13 | Mini Alt Abs Sine | ![](images/opzx3_ws/opzx3_ws_13.png) |  |
+| 14 | Half Square | ![](images/opzx3_ws/opzx3_ws_14.png) |  |
 | 15 | \--- |  |  |
-| 16 | Triangle | ![][image101] |  |
-| 17 | Half Triangle | ![][image102] |  |
-| 18 | Abs Triangle | ![][image103] |  |
-| 19 | Quad Abs Triangle | ![][image104] |  |
-| 20 | Alt Triangle | ![][image105] |  |
-| 21 | Alt Abs Triangle | ![][image106] |  |
-| 22 | Quad Half Square | ![][image107] |  |
+| 16 | Triangle | ![](images/opzx3_ws/opzx3_ws_16.png) |  |
+| 17 | Half Triangle | ![](images/opzx3_ws/opzx3_ws_17.png) |  |
+| 18 | Abs Triangle | ![](images/opzx3_ws/opzx3_ws_18.png) |  |
+| 19 | Quad Abs Triangle | ![](images/opzx3_ws/opzx3_ws_19.png) |  |
+| 20 | Alt Triangle | ![](images/opzx3_ws/opzx3_ws_20.png) |  |
+| 21 | Alt Abs Triangle | ![](images/opzx3_ws/opzx3_ws_21.png) |  |
+| 22 | Quad Half Square | ![](images/opzx3_ws/opzx3_ws_22.png) |  |
 | 23 | \--- |  |  |
-| 24 | Diagram | ![][image108] |  |
-| 25 | Half Diagram | ![][image109] |  |
-| 26 | Abs Half Saw Up | ![][image110] |  |
-| 27 | Quad Abs Half Saw Up | ![][image111] |  |
-| 28 | Alt Diagram | ![][image112] |  |
-| 29 | Alt Quad Abs Half Saw Up | ![][image113] |  |
-| 30 | Quad Square | ![][image114] |  |
-| 31 | PCM(Audio) File |  | 任意の音声ファイルを 波形として利用 |
+| 24 | Diagram | ![](images/opzx3_ws/opzx3_ws_24.png) |  |
+| 25 | Half Diagram | ![](images/opzx3_ws/opzx3_ws_25.png) |  |
+| 26 | Abs Half Saw Up | ![](images/opzx3_ws/opzx3_ws_26.png) |  |
+| 27 | Quad Abs Half Saw Up | ![](images/opzx3_ws/opzx3_ws_27.png) |  |
+| 28 | Alt Diagram | ![](images/opzx3_ws/opzx3_ws_28.png) |  |
+| 29 | Alt Quad Abs Half Saw Up | ![](images/opzx3_ws/opzx3_ws_29.png) |  |
+| 30 | Quad Square | ![](images/opzx3_ws/opzx3_ws_30.png) |  |
+| 31 | PCM(Audio) File |  | 任意の音声ファイルを波形として利用 |
+| 32 | [EX000]Alternating Abs Sine | ![](images/opzx3_ws/opzx3_ws_32.png) |  |
+| 33 | [EX001]Derived Square | ![](images/opzx3_ws/opzx3_ws_33.png) |  |
+| 34 | [EX002]Saw Down | ![](images/opzx3_ws/opzx3_ws_34.png) |  |
+| 35 | [EX003]Saw Up | ![](images/opzx3_ws/opzx3_ws_35.png) |  |
+| 36 | [EX004]Saw + Sine | ![](images/opzx3_ws/opzx3_ws_36.png) |  |
+| 37 | [EX005]Pulse 25% | ![](images/opzx3_ws/opzx3_ws_37.png) |  |
+| 38 | [EX006]Pulse 12.5% | ![](images/opzx3_ws/opzx3_ws_38.png) |  |
+| 39 | [EX007]Pulse 6.25% | ![](images/opzx3_ws/opzx3_ws_39.png) |  |
+| 40 | [EX008]Round Square | ![](images/opzx3_ws/opzx3_ws_40.png) |  |
+| 41 | [EX009]Impulse Train | ![](images/opzx3_ws/opzx3_ws_41.png) |  |
+| 42 | [EX010]Comb / Multi-pulse | ![](images/opzx3_ws/opzx3_ws_42.png) |  |
+| 43 | [EX011]Resonant Saw (Low) | ![](images/opzx3_ws/opzx3_ws_43.png) |  |
+| 44 | [EX012]Resonant Saw (High) | ![](images/opzx3_ws/opzx3_ws_44.png) |  |
+| 45 | [EX013]Resonant Triangle | ![](images/opzx3_ws/opzx3_ws_45.png) |  |
+| 46 | [EX014]Bulb Sine | ![](images/opzx3_ws/opzx3_ws_46.png) |  |
+| 47 | [EX015]Double Hump | ![](images/opzx3_ws/opzx3_ws_47.png) |  |
+| 48 | [EX016]Pseudo Voice Formant 1 | ![](images/opzx3_ws/opzx3_ws_48.png) |  |
+| 49 | [EX017]Pseudo Voice Formant 2 | ![](images/opzx3_ws/opzx3_ws_49.png) |  |
+| 50 | [EX018]Metallic 1 | ![](images/opzx3_ws/opzx3_ws_50.png) |  |
+| 51 | [EX019]Metallic 2 | ![](images/opzx3_ws/opzx3_ws_5.png) |  |
+| 52 | [EX020]Noise-Like | ![](images/opzx3_ws/opzx3_ws_52.png) |  |
+| 53 | [EX021]PD Resonance | ![](images/opzx3_ws/opzx3_ws_53.png) |  |
+| 54 | [EX022]PD Resonance High | ![](images/opzx3_ws/opzx3_ws_54.png) |  |
+| 55 | [EX023]4-Step Sine | ![](images/opzx3_ws/opzx3_ws_55.png) |  |
+| 56 | [EX024]8-Step Sine | ![](images/opzx3_ws/opzx3_ws_56.png) |  |
+| 57 | [EX025]Wavefolded Sine (Soft) | ![](images/opzx3_ws/opzx3_ws_57.png) |  |
+| 58 | [EX026]Wavefolded Sine (Hard) | ![](images/opzx3_ws/opzx3_ws_58.png) |  |
+| 59 | [EX027]Bitwise XOR Fractal | ![](images/opzx3_ws/opzx3_ws_59.png) |  |
+| 60 | [EX028]Bitwise AND Texture | ![](images/opzx3_ws/opzx3_ws_60.png) |  |
+| 61 | [EX029]Self-Modulated Sine(FB=1) | ![](images/opzx3_ws/opzx3_ws_6.png) |  |
+| 62 | [EX030]Self-Modulated Sine(FB=2) | ![](images/opzx3_ws/opzx3_ws_6.png) |  |
 
 ・「PCM」ボタンをクリックすると、波形として使用する音声ファイルを選択できます。  
 ・「WS」で鳴らす周期はキーを押したときの周波数、「FIX」のチェックを入れたときは「FFREQ」値に影響します。。  
