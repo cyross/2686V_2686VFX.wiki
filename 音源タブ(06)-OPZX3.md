@@ -521,7 +521,7 @@ SLに達成してからの減衰率を設定します。
 | 48 | [EX016]Pseudo Voice Formant 1 | ![](images/opzx3_ws/opzx3_ws_48.png) |  |
 | 49 | [EX017]Pseudo Voice Formant 2 | ![](images/opzx3_ws/opzx3_ws_49.png) |  |
 | 50 | [EX018]Metallic 1 | ![](images/opzx3_ws/opzx3_ws_50.png) |  |
-| 51 | [EX019]Metallic 2 | ![](images/opzx3_ws/opzx3_ws_5.png) |  |
+| 51 | [EX019]Metallic 2 | ![](images/opzx3_ws/opzx3_ws_51.png) |  |
 | 52 | [EX020]Noise-Like | ![](images/opzx3_ws/opzx3_ws_52.png) |  |
 | 53 | [EX021]PD Resonance | ![](images/opzx3_ws/opzx3_ws_53.png) |  |
 | 54 | [EX022]PD Resonance High | ![](images/opzx3_ws/opzx3_ws_54.png) |  |
