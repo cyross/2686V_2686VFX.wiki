@@ -1,5 +1,7 @@
 ### 目次
 
+- [GitHubリポジトリ](https://github.com/cyross/2686V_2686VFX)
+
 - [TOP・概要](https://github.com/cyross/2686V_2686VFX/wiki/2686V-2686VFX-%E3%82%AA%E3%83%9A%E3%83%AC%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3%E3%83%9E%E3%83%8B%E3%83%A5%E3%82%A2%E3%83%AB)
 - [画面構成](https://github.com/cyross/2686V_2686VFX/wiki/%E7%94%BB%E9%9D%A2%E6%A7%8B%E6%88%90)
 - [どの音が鳴るのか](https://github.com/cyross/2686V_2686VFX/wiki/%E3%81%A9%E3%81%AE%E9%9F%B3%E6%BA%90%E3%81%8C%E9%B3%B4%E3%82%8B%E3%81%AE%E3%81%8B)
