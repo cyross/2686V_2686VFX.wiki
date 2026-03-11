@@ -72,7 +72,10 @@
 ・アルゴリズム  
 ・選択できるアルゴリズムは以下を参照
 
-![alt](images/alg/ALG_OPL.png)
+| 2686V値 | アルゴリズム |
+| :---: | :---: |
+| 0 | ![alt](images/alg/ALG_OPL_00.png) |
+| 1 | ![alt](images/alg/ALG_OPL_01.png) |
 
 **・※アルゴリズムの構成にかかわらず、常時FB1の値が反映されます！**
 
