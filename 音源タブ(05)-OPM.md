@@ -72,7 +72,16 @@
 ・アルゴリズム  
 ・選択できるアルゴリズムは以下を参照
 
-![alt](images/alg/ALG_OPNA_OPN_OPM.png)
+| 2686V値 | アルゴリズム |
+| :---: | :---: |
+| 0 | ![alt](images/alg/ALG_OPNA_OPN_OPM_00.png) |
+| 1 | ![alt](images/alg/ALG_OPNA_OPN_OPM_01.png) |
+| 2 | ![alt](images/alg/ALG_OPNA_OPN_OPM_02.png) |
+| 3 | ![alt](images/alg/ALG_OPNA_OPN_OPM_03.png) |
+| 4 | ![alt](images/alg/ALG_OPNA_OPN_OPM_04.png) |
+| 5 | ![alt](images/alg/ALG_OPNA_OPN_OPM_05.png) |
+| 6 | ![alt](images/alg/ALG_OPNA_OPN_OPM_06.png) |
+| 7 | ![alt](images/alg/ALG_OPNA_OPN_OPM_07.png) |
 
 **・※アルゴリズムの構成にかかわらず、常時Feedback0の値が反映されます！**
 
