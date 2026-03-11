@@ -82,7 +82,44 @@
 ・アルゴリズム  
 ・選択できるアルゴリズムは以下を参照
 
-**※TBD**
+| 2686V値 | アルゴリズム | コード |
+| :---: | :---: | :---: |
+| 0 | ![alt](images/alg/ALG_OPZX3_00.png) | OPX-00 |
+| 1 | ![alt](images/alg/ALG_OPZX3_01.png) | OPX-01 |
+| 2 | ![alt](images/alg/ALG_OPZX3_02.png) | OPX-02 |
+| 3 | ![alt](images/alg/ALG_OPZX3_03.png) | OPX-03 |
+| 4 | ![alt](images/alg/ALG_OPZX3_04.png) | OPX-04 |
+| 5 | ![alt](images/alg/ALG_OPZX3_05.png) | OPX-05 |
+| 6 | ![alt](images/alg/ALG_OPZX3_06.png) | OPX-06 |
+| 7 | ![alt](images/alg/ALG_OPZX3_07.png) | OPX-07 |
+| 8 | ![alt](images/alg/ALG_OPZX3_08.png) | OPX-08 |
+| 9 | ![alt](images/alg/ALG_OPZX3_09.png) | OPX-09 |
+| 10 | ![alt](images/alg/ALG_OPZX3_10.png) | OPX-10 |
+| 11 | ![alt](images/alg/ALG_OPZX3_11.png) | OPX-11 |
+| 12 | ![alt](images/alg/ALG_OPZX3_12.png) | OPX-12 |
+| 13 | ![alt](images/alg/ALG_OPZX3_13.png) | OPX-13 |
+| 14 | ![alt](images/alg/ALG_OPZX3_14.png) | OPX-14 |
+| 15 | ![alt](images/alg/ALG_OPZX3_15.png) | OPX-15 |
+| 16 | ![alt](images/alg/ALG_OPZX3_16.png) | OPX-16 |
+| 17 | ![alt](images/alg/ALG_OPZX3_17.png) | OPX-17 |
+| 18 | ![alt](images/alg/ALG_OPZX3_18.png) | OPX-18 |
+| 19 | ![alt](images/alg/ALG_OPZX3_19.png) | OPX-19 |
+| 20 | ![alt](images/alg/ALG_OPZX3_20.png) | OPX-20 |
+| 21 | ![alt](images/alg/ALG_OPZX3_21.png) | OPX-21 |
+| 22 | ![alt](images/alg/ALG_OPZX3_22.png) | OPX-22 |
+| 23 | ![alt](images/alg/ALG_OPZX3_23.png) | OPX-23 |
+| 24 | ![alt](images/alg/ALG_OPZX3_24.png) | OPX-24 |
+| 25 | ![alt](images/alg/ALG_OPZX3_25.png) | OPX-25 |
+| 26 | ![alt](images/alg/ALG_OPZX3_26.png) | OPX-26 |
+| 27 | ![alt](images/alg/ALG_OPZX3_27.png) | OPX-27 |
+| 28 | ![alt](images/alg/ALG_OPZX3_28.png) | MA3-0 |
+| 29 | ![alt](images/alg/ALG_OPZX3_29.png) | MA3-1 |
+| 30 | ![alt](images/alg/ALG_OPZX3_30.png) | MA3-2 |
+| 31 | ![alt](images/alg/ALG_OPZX3_31.png) | MA3-3 |
+| 32 | ![alt](images/alg/ALG_OPZX3_32.png) | MA3-4 |
+| 33 | ![alt](images/alg/ALG_OPZX3_33.png) | MA3-5 |
+| 34 | ![alt](images/alg/ALG_OPZX3_34.png) | MA3-6 |
+| 35 | ![alt](images/alg/ALG_OPZX3_35.png) | MA3-7 |
 
 **・※基本的には、アルゴリズムの構成にかかわらず、常時FB1/FB3の値が反映されます！**
 
