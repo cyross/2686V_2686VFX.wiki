@@ -1,12 +1,12 @@
 ![alt](images/ui/2686V_opl.png)
 
-- このタブは、MSXのFM-PACの「**YM2413**」やMSX-Audioの「**Y8950**」、KONAMIの「**VRC-7**」などでおなじみ、「**OPL**」系音源のFM音源部分をシミュレート＋拡張したものです。  
+- このタブは、MSX-MUSICの「**YM2413**」やMSX-Audioの「**Y8950**」、KONAMIの「**VRC-7**」、「AdLib」、初期の「Sound Blaster」などでおなじみ、「**OPL**」系音源(OPL, OPLL, OPL2等)のFM音源部分をシミュレート＋拡張したものです。  
 - 一部スライダーのノブにマウスカーソルを合わせると、設定値の範囲が分かります。  
   - SETTINGタブでON/OFFを切り替えられます。  
 
 # メイングループ
 
-![alt](images/ui/2686V_OPL_main.png)
+![alt](images/ui/2686V_opl_main.png)
 
 - ここでは、音源全体に関わる係数を設定できます。
 
