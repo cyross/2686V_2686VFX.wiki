@@ -84,6 +84,26 @@
 
 - OP1に掛けるフィードバックを選択できます。  
 
+## INITIALIZEカテゴリ
+
+### Init Lfo : OPL ボタン
+
+- 各OPのLFO設定をOPL準拠にします。
+
+- AMS: 3.7Hz
+- AMD: 4.8dB
+- PMS: 6.4Hz
+- PMD: 14Cent
+
+### Init Lfo : OPLL ボタン
+
+- 各OPのLFO設定をOPLL準拠にします。
+
+- AMS: 6.06Hz
+- AMD: 1.2dB
+- PMS: 6.06Hz
+- PMD: 13.7Cent
+
 ## MASTER VOLUMEカテゴリ
 
 ### M.Vol
@@ -406,6 +426,23 @@ ONにすると、キーが高くなるほど音に変化をつけます。
 | 1 | Half | ![](images/opl_eg/opl_eg_1.png) |
 | 2 | Abs | ![](images/opl_eg/opl_eg_2.png) |
 | 3 | Pulse  | ![](images/opl_eg/opl_eg_3.png) |
+
+## ADSRカテゴリ
+
+### SUS
+
+ONにすると、リリースレートが強制的に一定となります。  
+
+**詳細仕様**
+
+| オートメーション名 | OPL\_OP(1-2)\_SUS |
+| :---: | :---: |
+| 値の範囲 | **0.0 ～ 1.0** |
+| 初期値 | **0.0(OFF)** |
+
+- これがONになると、リリースレートがRRの値に関わらず一定となります。  
+- レジスタモードの場合はRR=5の時の長さ、従来モードの場合は1.5秒になります。
+- 0.5～1でON、0～0.5でOFFになります。
 
 ## LFOカテゴリ
 
