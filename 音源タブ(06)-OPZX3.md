@@ -1,4 +1,8 @@
-![alt](images/ui/2686V_opzx3.png)
+# OPZX3タブ
+
+<p align="center">
+  <img alt="OPZX3タブ全景" src="images/ui/2686V_opzx3.png" width="50%">
+</p>
 
 - このタブでは、既存の音源のFM音源部分をマッシュアップした、独自のFM音源規格「**OPZX3**」をもとに実装しています。
 - OPZX3のOPは「YM2414」(OPZ)基準です。
@@ -14,7 +18,9 @@
 
 # メイングループ
 
-![alt](images/ui/2686V_opzx3_main.png)
+<p align="center">
+  <img alt="OPZX3タブ・メイングループ" src="images/ui/2686V_opzx3_main.png" width="25%">
+</p>
 
 - ここでは、音源全体に関わる係数を設定できます。
 

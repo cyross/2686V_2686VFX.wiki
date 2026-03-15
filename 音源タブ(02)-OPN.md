@@ -1,4 +1,8 @@
-![alt](images/ui/2686V_opn.png)
+# OPNタブ
+
+<p align="center">
+  <img alt="OPNタブ全景" src="images/ui/2686V_opn.png" width="50%">
+</p>
 
 - このタブは、PC-9801シリーズの「PC-9801-26」などでおなじみ、「**YM2203**」のFM音源部分をシミュレート＋拡張したものです。  
 - 一部スライダーのノブにマウスカーソルを合わせると、設定値の範囲が分かります。  
@@ -6,7 +10,10 @@
 
 # メイングループ
 
-![alt](images/ui/2686V_opn_main.png)
+
+<p align="center">
+  <img alt="OPNタブ・メイングループ" src="images/ui/2686V_opna_main.png" width="25%">
+</p>
 
 - ここでは、音源全体に関わる係数を設定できます。
 

@@ -1,4 +1,8 @@
-![alt](images/ui/2686V_wt.png)
+# WAVETABLEタブ
+
+<p align="center">
+  <img alt="WAVETABLEタブ全景" src="images/ui/2686V_wt.png" width="50%">
+</p>
 
 - このタブは、ファミコンディスクシステムやゲームボーイ、KONAMI VRC VIなどで使われた**波形メモリ**をシミュレート＋拡張したものです。  
 - 各パラメーターのうち、スライダーのノブをホバーすると、設定できる値の範囲が分かります。  
@@ -6,7 +10,9 @@
 
 # メイングループ
 
-![alt](images/ui/2686V_wt_main.png)
+<p align="center">
+  <img alt="WAVETABLEタブ・メイングループ" src="images/ui/2686V_wt_main.png" width="25%">
+</p>
 
 - ここでは、音源全体に関わる係数を設定できます。
 

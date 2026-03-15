@@ -1,4 +1,8 @@
-![alt](images/ui/2686V_opl.png)
+# OPLタブ
+
+<p align="center">
+  <img alt="OPLタブ全景" src="images/ui/2686V_opl.png" width="50%">
+</p>
 
 - このタブは、MSX-MUSICの「**YM2413**」やMSX-Audioの「**Y8950**」、KONAMIの「**VRC-7**」、「AdLib」、初期の「Sound Blaster」などでおなじみ、「**OPL**」系音源(OPL, OPLL, OPL2等)のFM音源部分をシミュレート＋拡張したものです。  
 - 一部スライダーのノブにマウスカーソルを合わせると、設定値の範囲が分かります。  
@@ -6,7 +10,9 @@
 
 # メイングループ
 
-![alt](images/ui/2686V_opl_main.png)
+<p align="center">
+  <img alt="OPLタブ・メイングループ" src="images/ui/2686V_opl_main.png" width="25%">
+</p>
 
 - ここでは、音源全体に関わる係数を設定できます。
 

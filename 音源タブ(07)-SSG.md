@@ -1,4 +1,8 @@
-![alt](images/ui/2686V_ssg.png)
+# SSGタブ
+
+<p align="center">
+  <img alt="SSGタブ全景" src="images/ui/2686V_ssg.png" width="50%">
+</p>
 
 - このタブは、YM2303やYM2608の**SSG部分**や、ファミコンなどで使われた**PSG**をシミュレート＋拡張したものです。  
 - 各パラメーターのうち、スライダーのノブをホバーすると、設定できる値の範囲が分かります。  
@@ -6,7 +10,9 @@
 
 # メイングループ
 
-![alt](images/ui/2686V_ssg_main.png)
+<p align="center">
+  <img alt="SSGタブ・メイングループ" src="images/ui/2686V_ssg_main.png" width="25%">
+</p>
 
 - ここでは、音源全体に関わる係数を設定できます。
 

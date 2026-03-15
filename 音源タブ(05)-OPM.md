@@ -1,4 +1,8 @@
-![alt](images/ui/2686V_opm.png)
+# OPMタブ
+
+<p align="center">
+  <img alt="OPMタブ全景" src="images/ui/2686V_opm.png" width="50%">
+</p>
 
 - このタブは、Sharp X1 や Sharp X68000などでおなじみ、「**YM2151**」のFM音源部分をシミュレート＋拡張したものです。
 
@@ -7,7 +11,9 @@
 
 # メイングループ
 
-![alt](images/ui/2686V_opm_main.png)
+<p align="center">
+  <img alt="OPMタブ・メイングループ" src="images/ui/2686V_opm_main.png" width="25%">
+</p>
 
 - ここでは、音源全体に関わる係数を設定できます。
 

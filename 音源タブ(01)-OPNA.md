@@ -1,4 +1,8 @@
-![alt](images/ui/2686V_opna.png)
+# OPNAタブ
+
+<p align="center">
+  <img alt="OPNAタブ全景" src="images/ui/2686V_opna.png" width="50%">
+</p>
 
 - このタブは、PC-9801シリーズの「PC-9801-86」や、PC-8801シリーズの「サウンドボードII」、セガ・メガドライブ(OPN2)などでおなじみ、「**YM2608**」のFM音源部分をシミュレ
 ート＋拡張させたものです。  
@@ -7,7 +11,9 @@
 
 # メイングループ
 
-![alt](images/ui/2686V_opna_main.png)
+<p align="center">
+  <img alt="OPNAタブ・メイングループ" src="images/ui/2686V_opna_main.png" width="25%">
+</p>
 
 - ビットクラッシャー、アルゴリズム、フィードバック、LFOを設定できます。  
 - OPNA実機と違い、ここでAMとPMを指定します。  

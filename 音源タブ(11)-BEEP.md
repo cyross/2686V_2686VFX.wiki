@@ -1,4 +1,8 @@
-![alt](images/ui/2686V_beep.png)
+# BEEPタブ
+
+<p align="center">
+  <img alt="BEEPタブ全景" src="images/ui/2686V_beep.png" width="50%">
+</p>
 
 - このタブは、まだパソコンに拡張音源が設定されていないころの、本体付属のビープスピーカーを利用した音源(**ビープ音)**をシミュレート＋拡張したものです。  
 - 音色設定は利用できません。  
@@ -8,7 +12,9 @@
 
 ## メイングループ
 
-![alt](images/ui/2686V_beep_main.png)
+<p align="center">
+  <img alt="BEEPタブ・メイングループ" src="images/ui/2686V_beep_main.png" width="25%">
+</p>
 
 - 音量設定や再生周波数の固定化、ADSRエンベロープを利用できます。  
 - ※実機とは違い、柔軟な周波数ができます。

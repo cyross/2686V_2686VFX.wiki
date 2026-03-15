@@ -1,4 +1,8 @@
-![alt](images/ui/2686V_adpcm.png)
+# ADPCMタブ
+
+<p align="center">
+  <img alt="ADPCMタブ全景" src="images/ui/2686V_adpcm.png" width="50%">
+</p>
 
 - このタブは、YM2608の**ADPCM**部分をシミュレート＋拡張したものです。  
 - サンプラーのように、音声ファイルを読み込み、押したキーの高さで再生できます。  
@@ -8,7 +12,9 @@
 
 # メイングループ
 
-![alt](images/ui/2686V_ADPCM_main.png)
+<p align="center">
+  <img alt="ADPCMタブ・メイングループ" src="images/ui/2686V_adpcm_main.png" width="25%">
+</p>
 
 - ここでは、音源全体に関わる係数を設定できます。
 

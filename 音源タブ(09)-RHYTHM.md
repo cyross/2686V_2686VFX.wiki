@@ -1,4 +1,8 @@
-![alt](images/ui/2686V_rhythm.png)
+# RHYTHMタブ
+
+<p align="center">
+  <img alt="RHYTHMタブ全景" src="images/ui/2686V_rhythm.png" width="50%">
+</p>
 
 - このタブは、YM2608の**リズム音源**部分をシミュレート＋拡張を行ったものです。  
 - 各パラメーターのうち、スライダーのノブをホバーすると、設定できる値の範囲が分かります。  
@@ -7,7 +11,9 @@
 
 # メイングループ
 
-![alt](images/ui/2686V_RHYTHM_main.png)
+<p align="center">
+  <img alt="RHYTHMタブ・メイングループ" src="images/ui/2686V_rhythm_main.png" width="25%">
+</p>
 
 - ここでは、音源全体に関わる係数を設定できます。
 

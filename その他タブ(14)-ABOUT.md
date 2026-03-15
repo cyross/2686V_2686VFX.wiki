@@ -1,4 +1,8 @@
-![alt](images/ui/2686V_about.png)
+# ABOUTタブ
+
+<p align="center">
+  <img alt="Aboutタブ全景" src="images/ui/2686V_about.png" width="50%">
+</p>
 
 - ここでは、このプラグインについての情報が表示されます。
 
