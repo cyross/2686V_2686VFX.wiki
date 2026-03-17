@@ -11,7 +11,7 @@
 # メイングループ
 
 <p align="center">
-  <img alt="WAVETABLEタブ・メイングループ" src="images/ui/2686V_wt_main.png" width="25%">
+  <img alt="WAVETABLEタブ・メイングループ" src="images/ui/2686V_wt_main.png" width="20%">
 </p>
 
 - ここでは、音源全体に関わる係数を設定できます。
@@ -211,7 +211,9 @@
 
 # カスタム波形グループ
 
-![カスタム波形が利用できる状態の画面](images/ui/2686V_wt_custom32.png)
+<p align="center">
+  <img alt="カスタム波形が利用できる状態の画面" src="images/ui/2686V_wt_custom_enable.png" width="80%">
+</p>
 
 - 「Form」セレクトを「Custom」にすると、以下のようなカスタム波形を作成できます。
 - 「Size」セレクトで、4種類のステップ数を選択できます。
@@ -222,12 +224,20 @@
 
 (32ステップの時)
 
+<p align="center">
+  <img alt="32ステップの時の画面" src="images/ui/2686V_wt_custom_32.png" width="60%">
+</p>
+
 | オートメーション名 | WT\_CUSTOM32\_n(0～31) |
 | :---: | :---: |
 | 値の範囲 | **\-1.0 ～ 1.0** |
 | 初期値 | **0.0** |
 
 (64ステップの時)
+
+<p align="center">
+  <img alt="64ステップの時の画面" src="images/ui/2686V_wt_custom_64.png" width="60%">
+</p>
 
 | オートメーション名 | WT\_CUSTOM64\_n(0～63) |
 | :---: | :---: |
@@ -236,12 +246,20 @@
 
 (128ステップの時)
 
+<p align="center">
+  <img alt="128ステップの時の画面" src="images/ui/2686V_wt_custom_128.png" width="60%">
+</p>
+
 | オートメーション名 | WT\_CUSTOM128\_n(0～127) |
 | :---: | :---: |
 | 値の範囲 | **\-1.0 ～ 1.0** |
 | 初期値 | **0.0** |
 
 (256ステップの時)
+
+<p align="center">
+  <img alt="256ステップの時の画面" src="images/ui/2686V_wt_custom_256.png" width="60%">
+</p>
 
 | オートメーション名 | WT\_CUSTOM256\_n(0～255) |
 | :---: | :---: |
@@ -259,17 +277,15 @@
   - Ctrl(Command)キーを押しながらドラッグすると、0.05単位で設定できます。
   - ShiftキーとCtrl(Command)キーを押しながらドラッグすると、0.1単位で設定できます。
 
-![alt](images/ui/2686V_wt_custom_smooth_btn.png)
+<p align="center">
+  <img alt="Smooth Waveformボタン" src="images/ui/2686V_wt_custom_smooth.png">
+</p>
 
 - 描画部分の下に、「`Smooth Waveform`」という名前のボタンがあります。これをクリックすると、描画した波形が滑らかになります。
 
-![alt](images/ui/2686V_wt_custom_all_btns.png)
+<p align="center">
+  <img alt="値更新ボタン" src="images/ui/2686V_wt_custom_all_btns.png" width="50%">
+</p>
 
 - 画面下部には、すべてのステップの値を一斉に変えることができるボタンが3種類あります。  
 - それぞれのボタンの機能は以下の通りです。
-
-| ボタンの色 | テキスト | 機能 |
-| :---: | :---: | :---: |
-| 緑 | -> 0.0 | 全ステップの値を0.0にします |
-| 赤 | -> 1.0 | 全ステップの値を1.0にします |
-| 青 | -> -1.0 | 全ステップの値を-1.0にします |

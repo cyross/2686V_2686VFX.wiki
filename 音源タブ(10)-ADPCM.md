@@ -13,7 +13,7 @@
 # メイングループ
 
 <p align="center">
-  <img alt="ADPCMタブ・メイングループ" src="images/ui/2686V_adpcm_main.png" width="25%">
+  <img alt="ADPCMタブ・メイングループ" src="images/ui/2686V_adpcm_main.png" width="20%">
 </p>
 
 - ここでは、音源全体に関わる係数を設定できます。
@@ -197,7 +197,7 @@ ONにすると、キーを押し続けたときにループ再生できます。
 
 # 音声ファイルグループ
 
-![alt](images/ui/2686V_ADPCM_file.png)
+![alt](images/ui/2686V_adpcm_file.png)
 
 - ここでは、音源ファイルのロードなどができます。
 

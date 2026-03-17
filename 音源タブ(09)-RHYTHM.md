@@ -52,7 +52,9 @@
 
 # パッドグループ
 
-![alt](images/ui/2686V_RHYTHM_pad.png)
+<p align="center">
+  <img alt="パッドグループ" src="images/ui/2686V_rhythm_pad.png">
+</p>
 
 - ここでは、パッド単位で係数を指定できます。
 

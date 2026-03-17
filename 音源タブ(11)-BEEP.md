@@ -13,7 +13,7 @@
 ## メイングループ
 
 <p align="center">
-  <img alt="BEEPタブ・メイングループ" src="images/ui/2686V_beep_main.png" width="25%">
+  <img alt="BEEPタブ・メイングループ" src="images/ui/2686V_beep_main.png" width="20%">
 </p>
 
 - 音量設定や再生周波数の固定化、ADSRエンベロープを利用できます。  

@@ -151,7 +151,9 @@
 
 # ボイスグループ
 
-![alt](images/ui/2686V_ssg_voice.png)
+<p align="center">
+  <img alt="ボイスグループ" src="images/ui/2686V_ssg_voice.png">
+</p>
 
 - ここでは、出力音に関わる係数を設定できます。
 
@@ -257,7 +259,9 @@ ONにすると、「Freq」をベースに、キーを押したときの高さ�
 
 # デューティ比グループ(1)
 
-![alt](images/ui/2686V_ssg_duty_preset.png)
+<p align="center">
+  <img alt="デューティ比グループ(1)" src="images/ui/2686V_ssg_duty_preset.png">
+</p>
 
 - ここでは、矩形波のデューティ比に関わる係数を設定できます。  
 - 「Model」欄で **0** が選択されているときの表示です。  
@@ -316,7 +320,9 @@ ONにすると位相が逆転します。
 
 # デューティ比グループ(2)
 
-![alt](images/ui/2686V_ssg_duty_ratio.png)
+<p align="center">
+  <img alt="デューティ比グループ(2)" src="images/ui/2686V_ssg_duty_ratio.png">
+</p>
 
 - ここでは、矩形波のデューティ比に関わる係数を設定できます。  
 - 「Model」欄で **1** が選択されているときの表示です。  
@@ -368,7 +374,9 @@ ONにすると位相が逆転します。
 
 # 三角波グループ(1)
 
-![alt](images/ui/2686V_ssg_tri_ktp.png)
+<p align="center">
+  <img alt="三角波グループ(1)" src="images/ui/2686V_ssg_tri_ktp.png">
+</p>
 
 - ここでは、三角波に関わる係数を設定できます。  
 - 「Key Track」のチェックが**ON**の時の表示です。  
@@ -408,7 +416,9 @@ ONにすると位相が逆転します。
 
 # 三角波グループ(2)
 
-![alt](images/ui/2686V_ssg_tri_freq.png)
+<p align="center">
+  <img alt="三角波グループ(2)" src="images/ui/2686V_ssg_tri_freq.png">
+</p>
 
 - ここでは、三角波に関わる係数を設定できます。  
 - 「Key Track」のチェックが**OFF**の時の表示です。  
@@ -460,7 +470,9 @@ ONにすると位相が逆転します。
 
 # ハードウェアエンベロープグループ
 
-![alt](images/ui/2686V_ssg_hwenv.png)
+<p align="center">
+  <img alt="ハードウェアエンベロープグループ" src="images/ui/2686V_ssg_hwenv.png">
+</p>
 
 - 波形に変調を掛けられます。
 

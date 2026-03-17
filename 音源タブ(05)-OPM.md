@@ -12,7 +12,7 @@
 # メイングループ
 
 <p align="center">
-  <img alt="OPMタブ・メイングループ" src="images/ui/2686V_opm_main.png" width="25%">
+  <img alt="OPMタブ・メイングループ" src="images/ui/2686V_opm_main.png" width="20%">
 </p>
 
 - ここでは、音源全体に関わる係数を設定できます。
@@ -284,7 +284,9 @@
 
 # オペレーターグループ
 
-![alt](images/ui/2686V_opm_params_rgm.png)
+<p align="center">
+  <img alt="パラメータグループ" src="images/ui/2686V_opm_params.png" width="20%">
+</p>
 
 - ここでは、オペレーター単位で係数を指定できます。
 
@@ -358,9 +360,6 @@
 - OFFの時は、従来通りのエンベロープ入力になります。
 - 0.5～1でON、0～0.5でOFFになります
 
-![alt](images/ui/2686V_opm_params.png)
-
-(RG-ENをOFFにした時のオペレーターグループ)
 
 ### RAR
 

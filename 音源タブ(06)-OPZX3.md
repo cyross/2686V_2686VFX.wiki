@@ -19,7 +19,7 @@
 # メイングループ
 
 <p align="center">
-  <img alt="OPZX3タブ・メイングループ" src="images/ui/2686V_opzx3_main.png" width="25%">
+  <img alt="OPZX3タブ・メイングループ" src="images/ui/2686V_opzx3_main.png" width="20%">
 </p>
 
 - ここでは、音源全体に関わる係数を設定できます。
@@ -304,7 +304,9 @@
 
 # オペレーターグループ
 
-![alt](images/ui/2686V_opzx3_params_rgm.png)
+<p align="center">
+  <img alt="パラメータグループ" src="images/ui/2686V_opzx3_params.png" width="20%">
+</p>
 
 - ここでは、オペレーター単位で係数を指定できます。
 
@@ -377,10 +379,6 @@
 - ONにすると、エンベロープの設定がレジスタ入力モードになります。
 - OFFの時は、従来通りのエンベロープ入力になります。
 - 0.5～1でON、0～0.5でOFFになります
-
-![alt](images/ui/2686V_opzx3_params.png)
-
-(RG-ENをOFFにした時のオペレーターグループ)
 
 ### RAR
 
