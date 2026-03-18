@@ -30,7 +30,7 @@
 
 | オートメーション名 | OPZX3\_BIT |
 | :---: | :---: |
-| 値の範囲 | **1 ～ 5** |
+| 値の範囲 | **1 ～ 6** |
 | 初期値 | **5** |
 
 - 内部で処理しているビット深度を指定します。  
@@ -43,6 +43,7 @@
 | 3 | 6bit(64 steps) |
 | 4 | 8bit(256 steps) |
 | 5 | Raw |
+| 6 | 7bit(128 steps) |
 
 ### RATE
 
@@ -290,15 +291,81 @@ ONにすると、「Freq」をベースに、キーを押したときの高さ�
 | 初期値 | **0** |
 
 - 規定の矩形波のデューティ比リスト  
-- 選択できる比率は以下を参照
 
-| 2686V値 | DT比 | 比率 | 分数 | 2686V値 | DT比 | 比率 | 分数 |
-| :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 0 | 1:1 | 0.5 | 1/2 | 5 | 1:4 | 0.2 | 1/5 |
-| 1 | 7:9 | 0.4375 | 7/16 | 6 | 3:13 | 0.1875 | 3/16 |
-| 2 | 3:5 | 0.375 | 3/8 | 7 | 1:7 | 0.125 | 1/8 |
-| 3 | 5:11 | 0.3125 | 5/16 | 8 | 1:15 | 0.0625 | 1/16 |
-| 4 | 1:3 | 0.25 | 1/4 |  |  |  |  |
+
+<details>
+<summary>選択できるデューティ比の詳細は、こちらをクリックしてください</summary>
+
+<p align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="center">2686V値</th>
+        <th align="center">デューティ比</th>
+        <th align="center">比率</th>
+        <th align="center">分数</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">00</td>
+        <td align="center">1:1</td>
+        <td align="center">0.5</td>
+        <td align="center">1/2</td>
+      </tr>
+      <tr>
+        <td align="center">01</td>
+        <td align="center">7:9</td>
+        <td align="center">0.4375</td>
+        <td align="center">7/16</td>
+      </tr>
+      <tr>
+        <td align="center">02</td>
+        <td align="center">3:5</td>
+        <td align="center">0.375</td>
+        <td align="center">3/8</td>
+      </tr>
+      <tr>
+        <td align="center">03</td>
+        <td align="center">5:11</td>
+        <td align="center">0.3125</td>
+        <td align="center">5/16</td>
+      </tr>
+      <tr>
+        <td align="center">04</td>
+        <td align="center">1:3</td>
+        <td align="center">0.25</td>
+        <td align="center">1/4</td>
+      </tr>
+      <tr>
+        <td align="center">05</td>
+        <td align="center">1:4</td>
+        <td align="center">0.2</td>
+        <td align="center">1/5</td>
+      </tr>
+      <tr>
+        <td align="center">06</td>
+        <td align="center">3:13</td>
+        <td align="center">0.1875</td>
+        <td align="center">3/16</td>
+      </tr>
+      <tr>
+        <td align="center">07</td>
+        <td align="center">1:7</td>
+        <td align="center">0.125</td>
+        <td align="center">1/8</td>
+      </tr>
+      <tr>
+        <td align="center">08</td>
+        <td align="center">1:15</td>
+        <td align="center">0.0625</td>
+        <td align="center">1/16</td>
+      </tr>
+    </tbody>
+  </table>
+</p>
+
+</details>
 
 ## INVERTカテゴリ
 
@@ -504,14 +571,88 @@ ONにすると、波形への変調が効くようになります。
 | 初期値 | **0** |
 
 - ハードウェアエンベロープの形状  
-- 選択できる形状は以下の表を参照
 
-| 2686V値 | エンベロープ形状 | 2686V値 | エンベロープ形状 |
-| :---: | :---: | :---: | :---: |
-| 0 | Saw Down | 4 | Saw Up |
-| 1 | Saw Down & Hold | 5 | Saw Up & Hold |
-| 2 | Triangle | 6 | Triangle Invert |
-| 3 | Alternative Saw Down & Hold | 7 | Alternative Saw Up & Hold |
+<details>
+<summary>選択できる波形の詳細は、こちらをクリックしてください</summary>
+
+<p align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="center">2686V値</th>
+        <th align="center">表記</th>
+        <th align="center">アルゴリズム</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">00</td>
+        <td align="center">Normal</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_00.png" width="50%">
+          </td>
+      </tr>
+      <tr>
+        <td align="center">01</td>
+        <td align="center">Saw Down</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_01.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">02</td>
+        <td align="center">Saw Down & Hold</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_02.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">03</td>
+        <td align="center">Triangle</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_03.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">04</td>
+        <td align="center">Alternative Saw Down & Hold</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_04.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">05</td>
+        <td align="center">Saw Up</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_05.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">06</td>
+        <td align="center">Saw Up & Hold</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_06.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">07</td>
+        <td align="center">Triangle Invert</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_07.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">08</td>
+        <td align="center">Alternative Saw Up & Hold</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_08.png" width="50%">
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</p>
+
+</details>
 
 ### Period
 

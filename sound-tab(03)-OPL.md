@@ -30,7 +30,7 @@
 
 | オートメーション名 | OPZX3\_BIT |
 | :---: | :---: |
-| 値の範囲 | **1 ～ 5** |
+| 値の範囲 | **1 ～ 6** |
 | 初期値 | **5** |
 
 - 内部で処理しているビット深度を指定します。  
@@ -43,6 +43,7 @@
 | 3 | 6bit(64 steps) |
 | 4 | 8bit(256 steps) |
 | 5 | Raw |
+| 6 | 7bit(128 steps) |
 
 ### RATE
 
@@ -77,15 +78,40 @@
 | 値の範囲 | **0 ～ 1** |
 | 初期値 | **0** |
 
-- アルゴリズム  
-- 選択できるアルゴリズムは以下を参照
+- モジュレーションを掛ける経路を選択します。  
 
-| 2686V値 | アルゴリズム |
-| :---: | :---: |
-| 0 | ![alt](images/alg/ALG_OPL_00.png) |
-| 1 | ![alt](images/alg/ALG_OPL_01.png) |
+<details>
+<summary>選択できるアルゴリズムの詳細は、こちらをクリックしてください</summary>
 
-**・※アルゴリズムの構成にかかわらず、常時FB1の値が反映されます！**
+<p align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="center">2686V値</th>
+        <th align="center">表記</th>
+        <th align="center">アルゴリズム</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">00</td>
+        <td align="center">&lt;OPL-00&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPL_00.png" width="50%">
+          </td>
+      </tr>
+      <tr>
+        <td align="center">01</td>
+        <td align="center">&lt;OPL-01&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPL_01.png" width="50%">
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</p>
+
+</details>
 
 ### FB1
 
@@ -95,6 +121,7 @@
 | 初期値 | **0** |
 
 - OP1に掛けるフィードバックを選択できます。  
+- **<font color="blue">※アルゴリズムの構成にかかわらず、常時 OP1 の出力に FB1 の値が反映されます！</font>**
 
 ## INITIALIZEカテゴリ
 
@@ -159,17 +186,9 @@
 | 値の範囲 | **0 ～ 15** |
 | 初期値 | **1** |
 
-オペレータへの増幅倍率を指定します。  
-- 与える値と倍率は、以下の表をご参照ください。
-
-| 2686V値 | レジスタ値 | 変化幅 |
-| :---: | :---: | :---: |
-| 0 | 0 | 0.5倍 |
-| 1 | 1 | 1倍 |
-| 2 | 2 | 2倍 |
-| : | : | : |
-| 14 | 14 | 14倍 |
-| 15 | 15 | 15倍 |
+- オペレータへの増幅倍率を指定します。  
+- 1～15の場合は、1倍～15倍になります。
+- 0の場合は半分になります。
 
 ### RG-EN
 
@@ -340,16 +359,58 @@
 | 初期値 | **0** |
 
 - ADSRの代わりにかけるエンベロープの形状を指定します。
-- 選択できる形状は以下をご参照ください。
 
-| 2686V値 | 形状 | 波形図 |
-| :---: | :---: | :---: |
-| 0 | Sine | ![](images/opl_eg/opl_eg_0.png) |
-| 1 | Half Sine | ![](images/opl_eg/opl_eg_1.png) |
-| 2 | Abs Sine | ![](images/opl_eg/opl_eg_2.png) |
-| 3 | Pulse Sine | ![](images/opl_eg/opl_eg_3.png) |
+<details>
+<summary>選択できる波形の詳細は、こちらをクリックしてください</summary>
 
-**詳細仕様**
+<p align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="center">2686V値</th>
+        <th align="center">波形</th>
+        <th align="center">波形図</th>
+        <th align="center">備考</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">00</td>
+        <td align="center">Sine</td>
+        <td align="center">
+          <img alt="WS" src="images/opl_eg/opl_eg_0.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">01</td>
+        <td align="center">Half Sine</td>
+        <td align="center">
+          <img alt="WS" src="images/opl_eg/opl_eg_1.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">02</td>
+        <td align="center">Abs Sine</td>
+        <td align="center">
+          <img alt="WS" src="images/opl_eg/opl_eg_2.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">03</td>
+        <td align="center">Pulse Sine</td>
+        <td align="center">
+          <img alt="WS" src="images/opl_eg/opl_eg_3.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+    </tbody>
+  </table>
+</p>
+
+</details>
 
 ## ADSRカテゴリ
 
@@ -447,4 +508,4 @@
 ### MMLカテゴリ
 
 - ここでは、「MML」ボタンをクリックすることで、ダイアログに入力した内容が各パラメータに反映されます。  
-- 詳細は、[MML仕様](#mml仕様)をご参照ください。
+- 詳細は、[MML仕様](/MML-spec.md)をご参照ください。

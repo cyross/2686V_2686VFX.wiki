@@ -31,7 +31,7 @@
 
 | オートメーション名 | OPZX3\_BIT |
 | :---: | :---: |
-| 値の範囲 | **1 ～ 5** |
+| 値の範囲 | **1 ～ 6** |
 | 初期値 | **5** |
 
 - 内部で処理しているビット深度を指定します。  
@@ -44,6 +44,7 @@
 | 3 | 6bit(64 steps) |
 | 4 | 8bit(256 steps) |
 | 5 | Raw |
+| 6 | 7bit(128 steps) |
 
 ### RATE
 
@@ -78,17 +79,54 @@
 | 値の範囲 | **0 ～ 3**  |
 | 初期値 | **3** |
 
-- アルゴリズム  
-- 選択できるアルゴリズムは以下を参照
+- モジュレーションを掛ける経路を選択します。  
 
-| 2686V値 | アルゴリズム |
-| :---: | :---: |
-| 0 | ![alt](images/alg/ALG_OPL3_00.png) |
-| 1 | ![alt](images/alg/ALG_OPL3_01.png) |
-| 2 | ![alt](images/alg/ALG_OPL3_02.png) |
-| 3 | ![alt](images/alg/ALG_OPL3_03.png) |
+<details>
+<summary>選択できるアルゴリズムの詳細は、こちらをクリックしてください</summary>
 
-**・※アルゴリズムの構成にかかわらず、常時FB1/FB3の値が反映されます！**
+<p align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="center">2686V値</th>
+        <th align="center">表記</th>
+        <th align="center">アルゴリズム</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">00</td>
+        <td align="center">&lt;OPL3-00&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPL3_00.png" width="50%">
+          </td>
+      </tr>
+      <tr>
+        <td align="center">01</td>
+        <td align="center">&lt;OPL3-01&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPL3_01.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">02</td>
+        <td align="center">&lt;OPL3-02&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPL3_02.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">03</td>
+        <td align="center">&lt;OPL3-03&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPL3_03.png" width="50%">
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</p>
+
+</details>
 
 ### FB1
 
@@ -98,6 +136,7 @@
 | 初期値 | **0** |
 
 - OP1に掛けるフィードバックを選択できます。  
+- **<font color="blue">※アルゴリズムの構成にかかわらず、常時 OP1 の出力に FB1 の値が反映されます！</font>**
 
 ### FB3
 
@@ -107,6 +146,7 @@
 | 初期値 | **0** |
 
 - OP3に掛けるフィードバックを選択できます。  
+- **<font color="blue">※アルゴリズムの構成にかかわらず、常時 OP3 の出力に FB3 の値が反映されます！</font>**
 
 ## INITIALIZEカテゴリ
 
@@ -169,17 +209,9 @@
 | 値の範囲 | **0 ～ 15** |
 | 初期値 | **1** |
 
-オペレータへの増幅倍率を指定します。  
-- 与える値と倍率は、以下の表をご参照ください。
-
-| 2686V値 | レジスタ値 | 変化幅 |
-| :---: | :---: | :---: |
-| 0 | 0 | 0.5倍 |
-| 1 | 1 | 1倍 |
-| 2 | 2 | 2倍 |
-| : | : | : |
-| 14 | 14 | 14倍 |
-| 15 | 15 | 15倍 |
+- オペレータへの増幅倍率を指定します。  
+- 1～15の場合は、1倍～15倍になります。
+- 0の場合は半分になります。
 
 ### RG-EN
 
@@ -354,20 +386,106 @@
 | 初期値 | **0**  |
 
 - ADSRの代わりにかけるエンベロープの形状  
-- 選択できる形状は以下の表をご参照ください。
 
-| 2686V値 | 形状 | 波形図 |
-| :---: | :---: | :---: |
-| 0 | Sine | ![alt](images/opl3_eg/OPL3_EG_00.png) |
-| 1 | Half Sine | ![alt](images/opl3_eg/OPL3_EG_01.png) |
-| 2 | Abs Sine | ![alt](images/opl3_eg/OPL3_EG_02.png) |
-| 3 | Pulse Sine | ![alt](images/opl3_eg/OPL3_EG_03.png) |
-| 4 | Alternative Sine | ![alt](images/opl3_eg/OPL3_EG_04.png) |
-| 5 | Alternative Abs Sine | ![alt](images/opl3_eg/OPL3_EG_05.png) |
-| 6 | Square | ![alt](images/opl3_eg/OPL3_EG_06.png) |
-| 7 | Derived Square | ![alt](images/opl3_eg/OPL3_EG_07.png) |
-| 8 | [EX01]Round Square | ![alt](images/opl3_eg/OPL3_EG_08.png)  |
-| 9 | [EX02]Log Saw | ![alt](images/opl3_eg/OPL3_EG_09.png) |
+<details>
+<summary>選択できる波形の詳細は、こちらをクリックしてください</summary>
+
+<p align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="center">2686V値</th>
+        <th align="center">波形</th>
+        <th align="center">波形図</th>
+        <th align="center">備考</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">00</td>
+        <td align="center">Sine</td>
+        <td align="center">
+          <img alt="WS" src="images/opl3_eg/OPL3_EG_00.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">01</td>
+        <td align="center">Half Sine</td>
+        <td align="center">
+          <img alt="WS" src="images/opl3_eg/OPL3_EG_01.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">02</td>
+        <td align="center">Abs Sine</td>
+        <td align="center">
+          <img alt="WS" src="images/opl3_eg/OPL3_EG_02.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">03</td>
+        <td align="center">Pulse Sine</td>
+        <td align="center">
+          <img alt="WS" src="images/opl3_eg/OPL3_EG_03.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">04</td>
+        <td align="center">Alt Sine</td>
+        <td align="center">
+          <img alt="WS" src="images/opl3_eg/OPL3_EG_04.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">05</td>
+        <td align="center">Alt Abs Sine</td>
+        <td align="center">
+          <img alt="WS" src="images/opl3_eg/OPL3_EG_05.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">06</td>
+        <td align="center">Square</td>
+        <td align="center">
+          <img alt="WS" src="images/opl3_eg/OPL3_EG_06.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">07</td>
+        <td align="center">Derived Square</td>
+        <td align="center">
+          <img alt="WS" src="images/opl3_eg/OPL3_EG_07.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">08</td>
+        <td align="center">[EX01]Round Square</td>
+        <td align="center">
+          <img alt="WS" src="images/opl3_eg/OPL3_EG_08.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+      <tr>
+        <td align="center">09</td>
+        <td align="center">[EX02]Log Saw</td>
+        <td align="center">
+          <img alt="WS" src="images/opl3_eg/OPL3_EG_09.png" width="100px" height="50px">
+        </td>
+        <td align="center"></td>
+      </tr>
+    </tbody>
+  </table>
+</p>
+
+</details>
 
 ## LFOカテゴリ
 
@@ -448,4 +566,4 @@
 ### MMLカテゴリ
 
 - ここでは、「MML」ボタンをクリックすることで、ダイアログに入力した内容が各パラメータに反映されます。  
-- 詳細は、[MML仕様](#mml仕様)をご参照ください。
+- 詳細は、[MML仕様](/MML-spec.md)をご参照ください。

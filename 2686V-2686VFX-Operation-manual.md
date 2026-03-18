@@ -12,7 +12,7 @@
 
 ### v1.2.6 以前をご利用の皆様へ(2026.03.15)
 
-- v1.2.7 で破壊的な変更が行われたため、**v1.2.6以前に作成されたプリセットを読み込んだ際、OPNA/OPN/OPM/OPZX3のLFOの設定が正常に反映ません**。恐れ入りますが、一旦読み込んだ後に、改めてLFOの設定のほど、よろしくお願いいたします。
+- v1.3.0 で破壊的な変更が行われたため、**v1.2.6以前に作成されたプリセットを読み込んだ際、OPNA/OPN/OPM/OPZX3のLFOの設定が正常に反映ません**。恐れ入りますが、一旦読み込んだ後に、改めてLFOの設定のほど、よろしくお願いいたします。
 
 ### v0.7.0 以前をご利用の皆様へ(2026.03.07)
 
@@ -24,41 +24,44 @@
 <summary>目次</summary>
 
 - 概要
-  - [はじめに](/2686V-2686VFX-オペレーションマニュアル.md#はじめに)
-  - [対応機種](/2686V-2686VFX-オペレーションマニュアル.md)
-  - [プラグイン規格](/2686V-2686VFX-オペレーションマニュアル.md)
-  - [プラグインバージョン](/2686V-2686VFX-オペレーションマニュアル.md)
-  - [構成](/2686V-2686VFX-オペレーションマニュアル.md)
-  - [インストール方法](/2686V-2686VFX-オペレーションマニュアル.md)
-  - [アンインストール方法](/2686V-2686VFX-オペレーションマニュアル.md)
-  - [ライセンス](/2686V-2686VFX-オペレーションマニュアル.md)
-  - [禁止事項](/2686V-2686VFX-オペレーションマニュアル.md)
-  - [免責事項](/2686V-2686VFX-オペレーションマニュアル.md)
-  - [商標について](/2686V-2686VFX-オペレーションマニュアル.md)
-- [画面構成](/画面構成.md)
-- [どの音源が鳴るのか](/どの音源が鳴るのか.md)
-- [音の流れ](/音の流れ.md)
+  - [はじめに](/2686V-2686VFX-Operation-manual.md#はじめに)
+  - [対応機種](/2686V-2686VFX-Operation-manual.md#対象機種)
+  - [プラグイン規格](/2686V-2686VFX-Operation-manual.md#プラグイン規格)
+  - [プラグインバージョン](/2686V-2686VFX-Operation-manual.md#プラグインバージョン)
+  - [動作確認済みDAW](/2686V-2686VFX-Operation-manual.md#動作確認済みDAW)
+  - [構成](/2686V-2686VFX-Operation-manual.md#構成)
+  - [インストール方法](/2686V-2686VFX-Operation-manual.md#インストール方法)
+  - [アンインストール方法](/2686V-2686VFX-Operation-manual.md#アンインストール方法)
+  - [起動方法](/2686V-2686VFX-Operation-manual.md#起動方法)
+  - [ライセンス](/2686V-2686VFX-Operation-manual.md#ライセンス)
+  - [禁止事項](/2686V-2686VFX-Operation-manual.md#禁止事項)
+  - [免責事項](/2686V-2686VFX-Operation-manual.md#免責事項)
+  - [利用許諾](/2686V-2686VFX-Operation-manual.md#利用許諾)
+  - [商標について](/2686V-2686VFX-Operation-manual.md#商標について)
+- [画面構成](/ui-structure.md)
+- [どの音源が鳴るのか](/where-sounds.md)
+- [音の流れ](/sound-flow.md)
 - 音源タブ
-  - [OPNAタブ](/音源タブ(01)-OPNA.md)
-  - [OPNタブ](/音源タブ(02)-OPN.md)
-  - [OPLタブ](/音源タブ(03)-OPL.md)
-  - [OPL3タブ](/音源タブ(04)-OPL3.md)
-  - [OPMタブ](/音源タブ(05)-OPM.md)
-  - [OPZX3タブ](/音源タブ(06)-OPZX3.md)
-  - [SSGタブ](/音源タブ(07)-SSG.md)
-  - [WAVETABLEタブ](/音源タブ(08)-WAVETABLE.md)
-  - [RHYTHMタブ](/音源タブ(09)-RHYTHM.md)
-  - [ADPCMタブ](/音源タブ(10)-ADPCM.md)
-  - [BEEPタブ](/音源タブ(11)-BEEP.md)
+  - [OPNAタブ](/sound-tab(01)-OPNA.md)
+  - [OPNタブ](/sound-tab(02)-OPN.md)
+  - [OPLタブ](/sound-tab(03)-OPL.md)
+  - [OPL3タブ](/sound-tab(04)-OPL3.md)
+  - [OPMタブ](/sound-tab(05)-OPM.md)
+  - [OPZX3タブ](/sound-tab(06)-OPZX3.md)
+  - [SSGタブ](/sound-tab(07)-SSG.md)
+  - [WAVETABLEタブ](/sound-tab(08)-WAVETABLE.md)
+  - [RHYTHMタブ](/sound-tab(09)-RHYTHM.md)
+  - [ADPCMタブ](/sound-tab(10)-ADPCM.md)
+  - [BEEPタブ](/sound-tab(11)-BEEP.md)
 - その他タブ
-  - [FXタブ](/その他タブ(01)-FX.md)
-  - [PRESETタブ](/その他タブ(02)-PRESET.md)
-  - [SETTINGSタブ](/その他タブ(03)-SETTINGS.md)
-  - [ABOUTタブ](/その他タブ(14)-ABOUT.md)
+  - [FXタブ](/alt-tab(01)-FX.md)
+  - [PRESETタブ](/alt-tab(02)-PRESET.md)
+  - [SETTINGSタブ](/alt-tab(03)-SETTINGS.md)
+  - [ABOUTタブ](/alt-tab(04)-ABOUT.md)
 - [2686VFX](/2686VFX.md)
-- [MML仕様](/MML仕様.md)
-- [更新履歴](/更新履歴.md)
-- [参考文献](/参考文献.md)
+- [MML仕様](/MML-spec.md)
+- [更新履歴](/release-notes.md)
+- [参考文献](/references.md)
 
 </details>
 
@@ -79,7 +82,12 @@
 
 ## プラグインバージョン
 
-- 最新は v1.2.7 です。
+- 最新は v1.3.2 です。
+
+## 動作確認済みDAW
+
+- Steinberg Cubase Pro 15 (Windows)
+- Image-Line FL Studio 2025 V25.2.4 (Windows)
 
 ## 構成
 
@@ -93,11 +101,41 @@
 - COPYINF.txt : GPLv3ライセンス条項
 - Assets : アセットファイルフォルダ
   - 2686V
-    - Presets       : 初期プリセットファイルフォルダ
-    - Resources     : リソースファイル(**フォルダ名や中のファイルは絶対に変更・編集・削除しないでください！**)
-    - Samples       : 初期サンプル(音声)ファイルフォルダ
+    - Presets                 : 初期プリセットファイルフォルダ
+      - OPLL Roms             : OPLLのROMプリセット音色(ご利用に関しては、必ず「"OPLL Roms" フォルダ内のプリセットに関して」をご確認ください！)
+      - SSG Drums             : "SSG RHYTHM Sample.xml" で使用するドラムサンプルファイルのもとになったプリセットファイル群
+      - WT Samples            : 波形メモリの参考用プリセットファイル群
+      - SSG RHYTHM Sample.xml : リズム音源サンプル用のプリセットです。
+      - Tekitou PSG.xml       : 適当に作った、参考用PSGプリセットです。
+    - Resources               : リソースファイル(**フォルダ名や中のファイルは絶対に変更・編集・削除しないでください！**)
+    - Samples                 : 初期サンプル(音声)ファイルフォルダ
+      - Noise Close HiHat.wav : "SSG RHYTHM Sample.xml" で使用するドラムサンプルファイル
+      - Noise Open HiHat.wav  : "SSG RHYTHM Sample.xml" で使用するドラムサンプルファイル
+      - Noise Snare.wav       : "SSG RHYTHM Sample.xml" で使用するドラムサンプルファイル
+      - SSG Cymbal.wav        : "SSG RHYTHM Sample.xml" で使用するドラムサンプルファイル
+      - SSG Kick.wav          : "SSG RHYTHM Sample.xml" で使用するドラムサンプルファイル
+      - SSG Perc.wav          : "SSG RHYTHM Sample.xml" で使用するドラムサンプルファイル
     - sample_bg.png : サンプル用壁紙
 ```
+
+### 添付のプリセットファイルについて
+
+- `OPLL Roms` フォルダ内プリセット以外の添付のプリセットファイルは、全て **無断転載厳禁** でお願いいたします(作品へのご利用・改変は自由です)。
+
+#### `OPLL Roms` フォルダ内のプリセットに関して
+
+- `OPLL Roms` フォルダ内のプリセットに関しましては、Plogue の David 氏が GitHub 上で公開されている `Copyright free OPLL(x) ROM patches` のパッチデータを参考にしています。
+- これらのパッチデータは、`CC BY-SA` の元で公開されていますので、これらのプリセットにつきまては、`CC BY-SA 4.0` の下で再配布・再利用が可能です。
+  - [CC-BY SA 4.0 (English)](https://creativecommons.org/licenses/by-sa/4.0/deed.en)
+  - [CC-BY SA 4.0 (日本語)](https://creativecommons.org/licenses/by-sa/4.0/deed.ja)
+
+### 添付のサンプルファイルについて
+
+- 添付のサンプルファイルは、全て **無断転載厳禁** でお願いいたします(作品へのご利用・改変は自由です)。
+
+### 添付プリセット・サンプルのご利用について
+
+- 添付プリセット・サンプル(特に明記されているもの以外)のご利用に関して、著者への事前申請や著作権表記は必要ございませんが、**一度ご連絡をいただくと著者が喜びます**ので、是非ご連絡のほど、よろしくお願いいたします。
 
 ## インストール方法
 

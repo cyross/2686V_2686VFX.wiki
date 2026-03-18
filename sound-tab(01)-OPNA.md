@@ -33,7 +33,7 @@
 
 | オートメーション名 | OPZX3\_BIT |
 | :---: | :---: |
-| 値の範囲 | **1 ～ 5** |
+| 値の範囲 | **1 ～ 6** |
 | 初期値 | **5** |
 
 - 内部で処理しているビット深度を指定します。  
@@ -46,6 +46,7 @@
 | 3 | 6bit(64 steps) |
 | 4 | 8bit(256 steps) |
 | 5 | Raw |
+| 6 | 7bit(128 steps) |
 
 ### RATE
 
@@ -82,21 +83,82 @@
 | 値の範囲 | **0 ～ 7** |
 | 初期値 | **0** |
 
-- アルゴリズム  
-- 選択できるアルゴリズムは以下を参照
+- モジュレーションを掛ける経路を選択します。  
 
-| 2686V値 | アルゴリズム |
-| :---: | :---: |
-| 0 | ![alt](images/alg/ALG_OPNA_OPN_OPM_00.png) |
-| 1 | ![alt](images/alg/ALG_OPNA_OPN_OPM_01.png) |
-| 2 | ![alt](images/alg/ALG_OPNA_OPN_OPM_02.png) |
-| 3 | ![alt](images/alg/ALG_OPNA_OPN_OPM_03.png) |
-| 4 | ![alt](images/alg/ALG_OPNA_OPN_OPM_04.png) |
-| 5 | ![alt](images/alg/ALG_OPNA_OPN_OPM_05.png) |
-| 6 | ![alt](images/alg/ALG_OPNA_OPN_OPM_06.png) |
-| 7 | ![alt](images/alg/ALG_OPNA_OPN_OPM_07.png) |
+<details>
+<summary>選択できるアルゴリズムの詳細は、こちらをクリックしてください</summary>
 
-**・※アルゴリズムの構成にかかわらず、常時FB1/FB3の値が反映されます！**
+<p align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="center">2686V値</th>
+        <th align="center">表記</th>
+        <th align="center">アルゴリズム</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">00</td>
+        <td align="center">&lt;OPNA-00&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPNA_OPN_OPM_00.png" width="50%">
+          </td>
+      </tr>
+      <tr>
+        <td align="center">01</td>
+        <td align="center">&lt;OPNA-01&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPNA_OPN_OPM_01.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">02</td>
+        <td align="center">&lt;OPNA-02&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPNA_OPN_OPM_02.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">03</td>
+        <td align="center">&lt;OPNA-03&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPNA_OPN_OPM_03.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">04</td>
+        <td align="center">&lt;OPNA-04&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPNA_OPN_OPM_04.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">05</td>
+        <td align="center">&lt;OPNA-05&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPNA_OPN_OPM_05.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">06</td>
+        <td align="center">&lt;OPNA-06&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPNA_OPN_OPM_06.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">07</td>
+        <td align="center">&lt;OPNA-07&gt;</td>
+        <td align="center">
+          <img alt="ALG" src="images/alg/ALG_OPNA_OPN_OPM_07.png" width="50%">
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</p>
+
+</details>
 
 ### FB1
 
@@ -106,6 +168,7 @@
 | 初期値 | **0** |
 
 - OP1に掛けるフィードバックを選択できます。  
+- **<font color="blue">※アルゴリズムの構成にかかわらず、常時 OP1 の出力に FB1 の値が反映されます！</font>**
 
 ### FB3
 
@@ -115,6 +178,7 @@
 | 初期値 | **0** |
 
 - OP3に掛けるフィードバックを選択できます。  
+- **<font color="blue">※アルゴリズムの構成にかかわらず、常時 OP3 の出力に FB3 の値が反映されます！</font>**
 
 ## N88 LFOカテゴリ
 
@@ -138,16 +202,48 @@
 
 - LFOの波形を選択します。
 - AM,PMともに同じ波形を利用します。
-- 選択できる波形は以下の通りです。
 
-| 2686V値 | 波形 |
-| :---: | ----- |
-| 0 | Saw Up |
-| 1 | Square |
-| 2 | Triangle |
-| 3 | Sample & Hold |
-| 4 | Saw Down & One Shot |
-| 5 | Triangle & One Shot |
+<details>
+<summary>選択できる波形の詳細は、こちらをクリックしてください</summary>
+
+<p align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="center">2686V値</th>
+        <th align="center">波形</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">00</td>
+        <td align="center">Saw Up</td>
+      </tr>
+      <tr>
+        <td align="center">01</td>
+        <td align="center">Square</td>
+      </tr>
+      <tr>
+        <td align="center">02</td>
+        <td align="center">Triangle</td>
+      </tr>
+      <tr>
+        <td align="center">03</td>
+        <td align="center">Sample & Hold</td>
+      </tr>
+      <tr>
+        <td align="center">04</td>
+        <td align="center">Saw Down & One Shot</td>
+      </tr>
+      <tr>
+        <td align="center">05</td>
+        <td align="center">Triangle & One Shot</td>
+      </tr>
+    </tbody>
+  </table>
+</p>
+
+</details>
 
 ### S.Dly
 
@@ -262,17 +358,9 @@
 | 値の範囲 | **0 ～ 15** |
 | 初期値 | **1** |
 
-オペレータへの増幅倍率を指定します。  
-- 与える値と倍率は、以下の表をご参照ください。
-
-| 2686V値 | レジスタ値 | 変化幅 |
-| :---: | :---: | :---: |
-| 0 | 0 | 0.5倍 |
-| 1 | 1 | 1倍 |
-| 2 | 2 | 2倍 |
-| : | : | : |
-| 14 | 14 | 14倍 |
-| 15 | 15 | 15倍 |
+- オペレータへの増幅倍率を指定します。  
+- 1～15の場合は、1倍～15倍になります。
+- 0の場合は半分になります。
 
 ### DT
 
@@ -465,19 +553,88 @@
 | 初期値 | **0** |
 
 - SSGエンベロープに掛ける波形を指定します。  
-- 選択できる波形は以下の表をご参照ください。
 
-| 2686V値 | 波形 | 波形図  | 備考 |
-| :---: | ----- | ----- | ----- |
-| 0 | Normal | ![alt](images/se/SEFREQ_00.png) | 指定なし |
-| 1 | Saw Down | ![alt](images/se/SEFREQ_01.png) |  |
-| 2 | Saw Down & Hold | ![alt](images/se/SEFREQ_02.png) |  |
-| 3 | Triangle | ![alt](images/se/SEFREQ_03.png) |  |
-| 4 | Alternative Saw Down & Hold | ![alt](images/se/SEFREQ_04.png) |  |
-| 5 | Saw Up | ![alt](images/se/SEFREQ_05.png) |  |
-| 6 | Saw Up & Hold | ![alt](images/se/SEFREQ_06.png) |  |
-| 7 | Triangle Invert | ![alt](images/se/SEFREQ_07.png) |  |
-| 8 | Alternative Saw Up & Hold | ![alt](images/se/SEFREQ_08.png) |  |
+<details>
+<summary>選択できる波形の詳細は、こちらをクリックしてください</summary>
+
+<p align="center">
+  <table>
+    <thead>
+      <tr>
+        <th align="center">2686V値</th>
+        <th align="center">表記</th>
+        <th align="center">アルゴリズム</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td align="center">00</td>
+        <td align="center">Normal</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_00.png" width="50%">
+          </td>
+      </tr>
+      <tr>
+        <td align="center">01</td>
+        <td align="center">Saw Down</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_01.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">02</td>
+        <td align="center">Saw Down & Hold</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_02.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">03</td>
+        <td align="center">Triangle</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_03.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">04</td>
+        <td align="center">Alternative Saw Down & Hold</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_04.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">05</td>
+        <td align="center">Saw Up</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_05.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">06</td>
+        <td align="center">Saw Up & Hold</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_06.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">07</td>
+        <td align="center">Triangle Invert</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_07.png" width="50%">
+        </td>
+      </tr>
+      <tr>
+        <td align="center">08</td>
+        <td align="center">Alternative Saw Up & Hold</td>
+        <td align="center">
+          <img alt="SE" src="images/se/SEFREQ_08.png" width="50%">
+        </td>
+      </tr>
+    </tbody>
+  </table>
+</p>
+
+</details>
 
 ### SEFREQ
 
@@ -640,4 +797,4 @@
 ## MMLカテゴリ
 
 - ここでは、「MML」ボタンをクリックすることで、ダイアログに入力した内容が各パラメータに反映されます。  
-- 詳細は、[MML仕様](#mml仕様)をご参照ください。
+- 詳細は、[MML仕様](/MML-spec.md)をご参照ください。

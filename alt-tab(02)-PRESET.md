@@ -37,6 +37,24 @@
 　プリセット情報を読み込めます。  
 - リスト中のプリセットをダブルクリックしても同様の操作が可能です。
 
+### コメントツールチップ
+
+- プリセットテーブルの行をホバーする(少々ラグがあります)と、コメントがツールチップとして表示されます。
+
+<p align="center">
+  <img alt="PRESETタブ・コメント" src="images/ui/2686V_preset_tooltip.png">
+</p>
+
+- 長さや行数が一定数超過した際は詰めて表示されます。
+
+<p align="center">
+  <img alt="PRESETタブ・コメント" src="images/ui/2686V_preset_tooltip_length.png">
+</p>
+
+<p align="center">
+  <img alt="PRESETタブ・コメント" src="images/ui/2686V_preset_tooltip_lines.png">
+</p>
+
 
 ## メタデータボックス(Preset Info)
 
