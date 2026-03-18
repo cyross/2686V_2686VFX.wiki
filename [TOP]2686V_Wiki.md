@@ -9,4 +9,4 @@
 
 ## 各種ページ
 
-- [2686V/2686VFX オペレーションマニュアル](/2686V-2686VFX-Operation-manual)
+- [2686V/2686VFX オペレーションマニュアル](2686V-2686VFX-Operation-manual)
