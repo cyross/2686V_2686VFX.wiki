@@ -12,5 +12,5 @@
 
 ## ２．最後に開いたタブ
 
-- 対象: `FX/PRESET/SETTING/ABOUT` の各タブ
+- 対象: `PRESET/SETTING/ABOUT` の各タブ
 - 最後に開いた音源タブの設定で音が鳴ります。

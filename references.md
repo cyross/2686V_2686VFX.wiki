@@ -45,3 +45,4 @@
 - [YAMAHA V50の取扱説明書](https://jp.yamaha.com/support/manuals/index.html?l=ja&k=V50)
 - [YAMAHA TX81Zの取扱説明書](https://jp.yamaha.com/products/music_production/synthesizers/tx81z/downloads.html#product-tabs)
 - [Programmer's Guide to OPL3 FM Music Synthesizer](https://www.gamedev.net/tutorials/programming/general-and-gameplay-programming/programmers-guide-to-opl3-fm-music-synthesizer-r447/)
+- [DOC@FMP7](http://fmpdoc.fmp.jp/)

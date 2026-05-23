@@ -7,14 +7,7 @@
 ### 2686V
 
 ```PlainText
-<MIDI Input> -> 
-　[ <音源タブ内処理> -> <ヘッドルーム確保> -> <FXタブ内処理> ] ->
-　　<Audio Output>
-```
-### 2686VFX
-
-```PlainText
-<Audio Input>  -> [ <FXタブ内処理> ] -> <Audio Output>
+<MIDI Input> -> [ <音源タブ内処理> -> <ヘッドルーム確保> -> <FXタブ内処理> ] -> <Audio Output>
 ```
 
 ## エフェクトの流れ
@@ -22,8 +15,5 @@
 エフェクトは、以下のように処理されます。
 
 ```PlainText
-<Audio Input>  -> [ <Filter> -> <Software LFO(Retro LFO)> ->
-　<Tremolo> -> <Vibrator> -> <Modern Bit Crusher> ->
-　　<Retro Bit Crusher> -> <Delay> -> <Reverb> -> <Soft Clipper>
-　　　 ] -> <Audio Output>
+<Audio Input>  -> [ <Filter> -> <Tremolo> -> <Vibrator> -> <Modern Bit Crusher> -> <Delay> -> <Reverb> ] -> <Audio Output>
 ```
