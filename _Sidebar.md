@@ -16,11 +16,15 @@
   - [RHYTHMタブ](sound-tab(09)-RHYTHM)
   - [ADPCMタブ](sound-tab(10)-ADPCM)
   - [BEEPタブ](sound-tab(11)-BEEP)
+- 拡張タブ
+  - [ADVANCEDタブ](ex-tab(01)-ADVANCED)
 - その他タブ
   - [FXペイン](alt-tab(01)-FX)
   - [PRESETタブ](alt-tab(02)-PRESET)
   - [SETTINGSタブ](alt-tab(03)-SETTINGS)
   - [ABOUTタブ](alt-tab(04)-ABOUT)
+- ペイン
+  - [FXペイン](alt-tab(01)-FX)
 - [MML仕様](MML-spec)
 - [更新履歴](release-notes)
 - [参考文献](references)
