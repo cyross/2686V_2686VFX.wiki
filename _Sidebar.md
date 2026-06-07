@@ -26,7 +26,10 @@
 - ペイン
   - [FXペイン](alt-tab(01)-FX)
 - [MML仕様](MML-spec)
-- [更新履歴](release-notes)
+- [更新履歴(最新)](release-notes)
+- [更新履歴(2.x.x)](release-notes_2_x_x)
+- [更新履歴(1.x.x)](release-notes_1_x_x)
+- [更新履歴(0.x.x)](release-notes_0_x_x)
 - [参考文献](references)
 
 - [GitHubリポジトリ](/cyross/2686V_2686VFX)

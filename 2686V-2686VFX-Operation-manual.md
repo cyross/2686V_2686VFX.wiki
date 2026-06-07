@@ -52,7 +52,10 @@
 - ペイン
   - [FXペイン](alt-tab(01)-FX)
 - [MML仕様](MML-spec)
-- [更新履歴](release-notes)
+- [更新履歴(最新)](release-notes)
+- [更新履歴(2.x.x)](release-notes_2_x_x)
+- [更新履歴(1.x.x)](release-notes_1_x_x)
+- [更新履歴(0.x.x)](release-notes_0_x_x)
 - [参考文献](references)
 
 </details>
@@ -64,9 +67,13 @@
 
 ## 対象機種
 
-- Windows 10以降(64ビットのみ)
-- Intel系のみ
-  - Arm非対応
+- Windows 11(64ビットのみ)
+  - x86-64
+  - ARM64 ※但し、動作未確認
+  - Arm64EC
+- Linux(64ビットのみ) ※但し、動作未確認 ※WSL2上のUbuntu24.04.1 LTS上でビルド
+  - x86-64
+  - ARM64
 
 ## プラグイン規格
 
@@ -74,12 +81,12 @@
 
 ## プラグインバージョン
 
-- 最新は v2.0.1 です。
+- 最新は v2.1.0 です。
 
 ## 動作確認済みDAW
 
-- Steinberg Cubase Pro 15 (Windows)
-- Image-Line FL Studio 2025 V25.2.4 (Windows)
+- Steinberg Cubase Pro 15 (Windows11/x64)
+- Image-Line FL Studio 2025 V25.2.4 (Windows11/x64)
 
 ## 構成
 
