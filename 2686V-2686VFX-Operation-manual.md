@@ -39,12 +39,13 @@
   - [OPMタブ](sound-tab(05)-OPM)
   - [OPZX3タブ](sound-tab(06)-OPZX3)
   - [SSGタブ](sound-tab(07)-SSG)
-  - [WAVETABLEタブ](sound-tab(08)-WAVETABLE)
+  - [WTタブ](sound-tab(08)-WAVETABLE)
+  - [WT2タブ](sound-tab(08-2)-WT2)
   - [RHYTHMタブ](sound-tab(09)-RHYTHM)
   - [ADPCMタブ](sound-tab(10)-ADPCM)
   - [BEEPタブ](sound-tab(11)-BEEP)
 - 拡張タブ
-  - [ADVANCEDタブ](ex-tab(01)-ADVANCED)
+  - [ADVタブ](ex-tab(01)-ADVANCED)
 - その他タブ
   - [PRESETタブ](alt-tab(02)-PRESET)
   - [SETTINGSタブ](alt-tab(03)-SETTINGS)

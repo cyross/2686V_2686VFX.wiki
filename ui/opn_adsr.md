@@ -1,0 +1,1 @@
+# ADSRエンベロープ(OPN/OPNA)
